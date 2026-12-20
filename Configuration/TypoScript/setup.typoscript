@@ -1,15 +1,15 @@
 plugin.tx_calendarize {
     view {
         templateRootPaths {
-            150 = EXT:calendarize_address/Resources/Private/Templates/
+            60 = EXT:calendarize_address/Resources/Private/Templates/
         }
 
         partialRootPaths {
-            150 = EXT:calendarize_address/Resources/Private/Partials/
+            60 = EXT:calendarize_address/Resources/Private/Partials/
         }
 
         layoutRootPaths {
-            150 = EXT:calendarize_address/Resources/Private/Layouts/
+            60 = EXT:calendarize_address/Resources/Private/Layouts/
         }
     }
     settings {
